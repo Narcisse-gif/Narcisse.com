@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+</head>
+<body>
+    
+    <header class="header">
+        <a href="#" class="logo">Narcisse</a>
+        <nav class="navbar">
+            <a href="#home" style="--i:1;" class="active">Home</a>
+            <a href="#about" style="--i:2;">About</a>
+            <a href="#services" style="--i:2;">Services</a>
+            <a href="#skills" style="--i:3;">Skills</a>
+            <a href="#project" style="--i:4;">Projects</a>
+            <a href="#contact" style="--i:5;">Contact</a>
+        </nav><
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-sci">
+            <a href="https://www.facebook.com/narcisse.yameogo.749821"><i class='bx bxl-facebook'></i></a>
+            <a href="https://www.linkedin.com/in/yameogo-narcisse-599ab1314/"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://github.com/Narcisse-gif"><i class='bx bxl-github'></i></a>
+        </div>
+
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>YAMEOGO Narcisse</h1>
+            <h3>And I'm a <span class="text"></span></h3>
+            <p>
+                <br>My expertise is to create digital solutions.
+            </p>
+            
+        </div>
+        <div class="home-img">
+            <div class="glowing-circle">
+                <span></span>
+                <span></span>
+                <div class="image">
+                    <img src="images/profile.jpg" alt="Narcisse's portrait">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <div class="glowing-circle">
+                <span></span>
+                <span></span>
+                <div class="image">
+                    <img src="images/profile.jpg" alt="portrait">
+                </div>
+            </div>
+        </div>
+        <div class="about-text">
+            <h3>About<span> Me</span></h3>
+            <h4>Full Stack Developer !</h4>
+            <p id="about-text">
+                I'm a Full Stack Developer with expertise in both front-end and back-end technologies. 
+                <span id="more-text" style="display: none;">
+                    I specialize in building complete web applications, from designing interactive user interfaces to managing server-side logic and databases. 
+                    With experience in languages like Java, Python, and PHP, I create seamless, scalable solutions that meet user needs and business goals. 
+                    I also handle deployment and version control, using tools like Github, Looker Studio.
+                </span>
+            </p>
+            <button id="toggle-btn" class="btn">Read More</button>
+        </div>
+    </section>
+
+
+    <section class="services" id="services">
+        <div class="container">
+            <h1 class="sub-title">My <span>Services</span></h1>
+            <div class="services-list">
+                <div>
+                    <i class='bx bx-code' style='color:#00eeff'></i>
+                    <h2>UI/UX Design</h2>
+                    <p id="about-text">
+                        I am passionate about creating designs that are not only beautiful but also functional and tailored to meet real user needs.My goal is to transform each project into an intuitive, engaging solution
+                        <span id="learn-text" style="display: none;">
+                            while ensuring a smooth and frictionless experience. 
+                            Don't hesitate to hire me if you need help.
+                        </span>
+                    </p>
+                    <a href="#" id="toggle-link" class="read">Learn more</a>
+                </div>
+                <div>
+                    <i class='bx bx-crop' style='color:#00eeff'></i>
+                    <h2>Web Development</h2>
+                    <p>
+                        With extensive experience in web development, I specialize in creating modern, responsive, and user-friendly websites that deliver seamless experiences across all devices.
+                        <span id="web-more-text" style="display: none;">
+                            My approach focuses on crafting well-structured, clean, and optimized code to ensure performance and scalability. 
+                        </span>
+                    </p>
+                    <a href="#" id="web-toggle-link" class="read">Learn more</a>
+                </div>
+                <div>
+                    <i class='bx bx-desktop' style='color:#00eeff'></i>
+                    <h2>Software Development</h2>
+                    <p>
+                        As a software developer, I specialize in designing and developing custom software solutions tailored to meet specific client needs.Whether it's for desktop, enterprise systems,
+                        <span id="software-more-text" style="display: none;">
+                            or automation, I ensure that each solution is high-performing and scalable.
+                        </span>
+                    </p>
+                    <a href="#" id="software-toggle-link" class="read">Learn more</a>
+                </div>
+                <div>
+                    <i class='bx bxs-mobile' style='color:#00eeff'></i>
+                    <h2>Mobile Development</h2>
+                    <p>
+                        As a mobile developer, I specialize in designing and developing custom mobile applications tailored to meet specific client needs.Whether it's for iOS, Android, or cross-platform, all your needs are covered.
+                        <span id="mobile-more-text" style="display: none;">
+                            I ensure that each solution is high-performing and scalable.
+                        </span>
+                    </p>
+                    <a href="#" id="mobile-toggle-link" class="read">Learn more</a>
+                </div>
+                <div>
+                    <i class='bx bxs-cloud' style='color:#00eeff'></i>
+                    <h2>Management & Hosting</h2>
+                    <p>
+                        As a management and hosting specialist, I focus on providing reliable and scalable solutions for businesses. This includes server management, cloud hosting, and ensuring optimal performance for web applications.
+                        <span id="management-more-text" style="display: none;">
+                            I provide hosting solutions that guarantee speed, security, and seamless scalability for every project.
+                        </span>
+                    </p>
+                    <a href="#" id="management-toggle-link" class="read">Learn more</a>
+                </div>
+                <div>
+                    <i class='bx bx-link-alt' style='color:#00eeff'></i>
+                    <h2>API and Web Services Integration</h2>
+                    <p>
+                        I focus on connecting different software systems and enabling them to communicate effectively. This includes designing RESTful APIs, integrating third-party services.
+                        <span id="api-more-text" style="display: none;">
+                            I provide solutions that enhance interoperability and streamline workflows for businesses.
+                        </span>
+                    </p>
+                    <a href="#" id="api-toggle-link" class="read">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <h1 class="sub-title" id="skills">My <span>Skills</span></h1>
+    <section>
+        <div class="container1">
+            <h1 class="heading1">Technical Skills</h1>
+            <div class="Technical-bars">
+                <div class="bar">
+                    <i style="color: #c95d2e" class='bx bxl-html5'></i>
+                    <i style="color: #147bbc" class='bx bxl-css3'></i>
+                    <i style="color: #b0bc1e" class='bx bxl-javascript'></i>
+                    <div class="info">
+                        <span>HTML CSS JAVASCRIPT</span>
+                    </div>
+                    <div class="progress-line html-css-javascript">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="bar">
+                    <i style="color: #c32ec9" class='bx bxl-python'></i>
+                    <div class="info">
+                        <span>Python</span>
+                    </div>
+                    <div class="progress-line python">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="bar">
+                    <i style="color: #69bcbc" class='bx bxl-java'></i>
+                    <div class="info">
+                        <span>Java</span>
+                    </div>
+                    <div class="progress-line php">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="bar">
+                    <i style="color: #ff0000" class='bx bxl-php'></i>
+                    <div class="info">
+                        <span>PHP</span>
+                    </div>
+                    <div class="progress-line java">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container1">
+            <h1 class="heading1">Professional Skills</h1>
+            <div class="radial-bars">
+                <div class="radial-bar">
+
+                    <svg x="6px" y="0px" viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80" ></circle>
+                        <circle class="path path-1" cx="100" cy="100" r="80" ></circle>
+                    </svg>
+                    <div class="percentage">90%</div>
+                    <div class="text">Creativity</div>
+                </div>
+                <div class="radial-bar">
+    
+                    <svg x="6px" y="0px" viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80" ></circle>
+                        <circle class="path path-2" cx="100" cy="100" r="80" ></circle>
+                    </svg>
+                    <div class="percentage">60%</div>
+                    <div class="text">Communication</div>
+                </div>
+                <div class="radial-bar">
+    
+                    <svg x="6px" y="0px" viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80" ></circle>
+                        <circle class="path path-3" cx="100" cy="100" r="80" ></circle>
+                    </svg>
+                    <div class="percentage">80%</div>
+                    <div class="text">Problem Solving</div>
+                </div>
+                <div class="radial-bar">
+    
+                    <svg x="6px" y="0px" viewBox="0 0 200 200">
+                        <circle class="progress-bar" cx="100" cy="100" r="80" ></circle>
+                        <circle class="path path-4" cx="100" cy="100" r="80" ></circle>
+                    </svg>
+                    <div class="percentage">85%</div>
+                    <div class="text">Team Work</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="portfolio">
+            <div class="main-text">
+                <h2 id="project">Latest <span> Projects</span></h2>
+                <div class="portfolio-content" >
+                    <div class="row">
+                        <img src="images/Weather forecast UI interface design designed by….jpeg" alt="image">
+                        <div class="layer">
+                            <h5>Weather Application</h5>
+                            <a href=""><p>This application provides real-time or forecasted weather information for a specified location. It leverages APIs, geolocation, and a user-friendly interface to deliver meteorological data in an accessible format.</p></a>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="images/Hi, Dribbbles! 🤟 Here is my exploration about….jpeg" alt="Preview of the Hotel Booking Website" />                                             
+                        <div class="layer">
+                            <h5>Hotels Booking Website</h5>
+                            <a href=""><p>This website allows users to search, compare, and book hotel rooms online. It provides an intuitive platform where customers can view available hotels, check room prices, read reviews, and make reservations in real-time. </p></a>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="images/To-Do List App by Sudhakar Mannam.jpeg" alt="image">
+                        <div class="layer">
+                            <h5>Notes Application</h5>
+                            <a href=""><p>This notes application helps users organize and manage their ideas, tasks, or important information in a digital format. It provides a simple and intuitive way to create, store, edit, and categorize notes, ensuring accessibility and productivity.</p></a>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="images/Artoon Solutions' quiz app_  Engage, connect, and….jpeg" alt="image">
+                        <div class="layer">
+                            <h5>Quiz App</h5>
+                            <a href=""><p>An interactive quiz app that lets users test their knowledge and track scores in real time.</p></a>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="images/Explore popular app, mobile, and interface designs….jpeg" alt="image">
+                        <div class="layer">
+                            <h5>Chat App</h5>
+                            <a href=""><p>A chat application enables real-time communication between users through text and multimedia messages. Designed for social, or professional use, it prioritizes user convenience, privacy, and seamless connectivity.</p></a>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="images/game.jpeg" alt="image">
+                        <div class="layer">
+                            <h5>Game</h5>
+                            <a href=""><p>This game application provides interactive entertainment through engaging gameplay, immersive graphics, and stimulating challenges. It is designed to entertain players of all ages and skill levels, often leveraging user-friendly controls.</p></a>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="images/5beef41b-b01d-4452-8e4f-3618622dced4.jpeg" alt="image">
+                        <div class="layer">
+                            <h5>School Management System</h5>
+                            <a href=""><p>A complete school management system for handling students, teachers, and courses efficiently.</p></a>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="images/Bookworm_great illustration style.jpeg" alt="image">
+                        <div class="layer">
+                            <h5>Library Management System</h5>
+                            <a href=""><p>A library management system for cataloging and managing library resources, including books, members, and transactions.</p></a>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <img src="images/Illustration inspo by Ryan Prudhomme _ Dribbble.jpeg" alt="image">
+                        <div class="layer">
+                            <h5>Money Management App</h5>
+                            <a href=""><p>This application helps users track their income, expenses, and savings goals, providing insights into their financial habits and encouraging better money management.</p></a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="call"><h2>Contact <span> Me</span></h2></div>
+
+    <footer class="footer" id="contact">
+        
+        <div class="section_container footer_container">
+            <div class="footer_col">
+                <div class="footer_links">
+                    <li>
+                        <span><i class="ri-phone-fill"></i></span>
+                        <div>
+                            <h5>Phone Number</h5>
+                            <p>+226 54 44 26 89</p>
+                            <p>+226 63 43 79 84</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span><i class="ri-record-mail-line"></i></span>
+                        <div>
+                            <h5>Email</h5>
+                            <p>ynarcisse15@gmail.com</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span><i class="ri-map-pin-2-line"></i></span>
+                        <div>
+                            <h5>Location</h5>
+                            <p>Koudougou, Burkina Faso</p>
+                        </div>
+                    </li>
+                </div>
+            </div>
+            <div class="form-container">
+                <form id="contact-form">
+                    <label for="first_name">Name</label><br>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name"><br>
+
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email address"><br>
+
+                    <label for="message">Message</label><br>
+                    <textarea id="message" name="message" rows="4" required placeholder="Write your message"></textarea><br>
+
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+
+                <!-- Notification container -->
+                <div id="popup" class="popup"></div>
+
+                <!-- EmailJS SDK -->
+                <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+                <script>
+                (function() {
+                emailjs.init("Vv0wFrLN5B-RApYWU"); // ta clé publique
+                })();
+
+                // Fonction pour afficher le popup
+                function showPopup(message, isError = false) {
+                const popup = document.getElementById('popup');
+                popup.textContent = message;
+                popup.classList.remove('error');
+                if (isError) popup.classList.add('error');
+                popup.classList.add('show');
+
+                setTimeout(() => {
+                    popup.classList.remove('show');
+                }, 3000); // disparaît après 3s
+                }
+
+                document.getElementById('contact-form').addEventListener('submit', function(event) {
+                event.preventDefault();
+
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+
+                emailjs.send("service_3vz7ree", "template_xgoouol", {
+                    name: name,
+                    email: email,
+                    message: message
+                })
+                .then(function(response) {
+                    console.log("✅ SUCCESS!", response.status, response.text);
+                    showPopup("Message sent successfully!");
+                    document.getElementById('contact-form').reset();
+                }, function(error) {
+                    console.log("❌ FAILED...", error);
+                    showPopup("Failed to send message. Try again!", true);
+                });
+                });
+                </script>
+
+        </div>
+    </footer>
+    <hr>
+    <div class="footer_bar">
+        Copyright @Narcisse 2024 web Design. All rights reserved.
+    </div>
+
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
